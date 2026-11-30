@@ -1,0 +1,6 @@
+{
+  "name": "StudyHub AI",
+  "description": "Apple-inspired minimalist AI study & productivity platform combining timetable, homework, flashcards, notes, quiz generator, pomodoro timer, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
